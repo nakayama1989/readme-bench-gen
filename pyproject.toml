@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readme-bench-gen"
+version = "0.1.0"
+description = "Generate safe Markdown benchmark tables for GitHub README files."
+readme = "README.md"
+authors = [{ name = "OpenAI OSS Maintainer" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+readme-bench = "readme_bench_gen.cli:main"
